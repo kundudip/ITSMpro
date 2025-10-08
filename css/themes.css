@@ -1,0 +1,362 @@
+/* Theme System */
+:root {
+    /* Light Theme Colors */
+    --primary-color: #667eea;
+    --primary-hover: #5a6fd8;
+    --secondary-color: #f8f9fa;
+    --success-color: #22c55e;
+    --danger-color: #ef4444;
+    --warning-color: #f59e0b;
+    --info-color: #3b82f6;
+}
+
+/* Light Theme */
+.theme-light {
+    --bg-color: #ffffff;
+    --text-color: #1f2937;
+    --text-secondary: #6b7280;
+    --border-color: #e5e7eb;
+    --hover-bg: #f3f4f6;
+    
+    /* Layout */
+    --header-bg: #ffffff;
+    --sidebar-bg: #f9fafb;
+    --sidebar-hover: #f3f4f6;
+    --content-bg: #f9fafb;
+    --card-bg: #ffffff;
+    --dropdown-bg: #ffffff;
+    
+    /* Form Elements */
+    --input-bg: #ffffff;
+    --table-header-bg: #f9fafb;
+    
+    /* Chat */
+    --chat-bg: #ffffff;
+    --message-bg: #f3f4f6;
+}
+
+/* Dark Theme */
+.theme-dark {
+    --bg-color: #111827;
+    --text-color: #f9fafb;
+    --text-secondary: #9ca3af;
+    --border-color: #374151;
+    --hover-bg: #374151;
+    
+    /* Layout */
+    --header-bg: #1f2937;
+    --sidebar-bg: #111827;
+    --sidebar-hover: #374151;
+    --content-bg: #0f172a;
+    --card-bg: #1f2937;
+    --dropdown-bg: #1f2937;
+    
+    /* Form Elements */
+    --input-bg: #374151;
+    --table-header-bg: #374151;
+    
+    /* Chat */
+    --chat-bg: #1f2937;
+    --message-bg: #374151;
+}
+
+/* Blue Theme */
+.theme-blue {
+    --primary-color: #3b82f6;
+    --primary-hover: #2563eb;
+    --bg-color: #f0f9ff;
+    --text-color: #0c4a6e;
+    --text-secondary: #0369a1;
+    --border-color: #bae6fd;
+    --hover-bg: #e0f2fe;
+    
+    /* Layout */
+    --header-bg: #ffffff;
+    --sidebar-bg: #f0f9ff;
+    --sidebar-hover: #e0f2fe;
+    --content-bg: #f8fafc;
+    --card-bg: #ffffff;
+    --dropdown-bg: #ffffff;
+    
+    /* Form Elements */
+    --input-bg: #ffffff;
+    --table-header-bg: #f0f9ff;
+    
+    /* Chat */
+    --chat-bg: #ffffff;
+    --message-bg: #e0f2fe;
+}
+
+/* Green Theme */
+.theme-green {
+    --primary-color: #059669;
+    --primary-hover: #047857;
+    --bg-color: #f0fdf4;
+    --text-color: #14532d;
+    --text-secondary: #166534;
+    --border-color: #bbf7d0;
+    --hover-bg: #dcfce7;
+    
+    /* Layout */
+    --header-bg: #ffffff;
+    --sidebar-bg: #f0fdf4;
+    --sidebar-hover: #dcfce7;
+    --content-bg: #f8fafc;
+    --card-bg: #ffffff;
+    --dropdown-bg: #ffffff;
+    
+    /* Form Elements */
+    --input-bg: #ffffff;
+    --table-header-bg: #f0fdf4;
+    
+    /* Chat */
+    --chat-bg: #ffffff;
+    --message-bg: #dcfce7;
+}
+
+/* Purple Theme */
+.theme-purple {
+    --primary-color: #7c3aed;
+    --primary-hover: #6d28d9;
+    --bg-color: #faf5ff;
+    --text-color: #581c87;
+    --text-secondary: #7c2d92;
+    --border-color: #d8b4fe;
+    --hover-bg: #f3e8ff;
+    
+    /* Layout */
+    --header-bg: #ffffff;
+    --sidebar-bg: #faf5ff;
+    --sidebar-hover: #f3e8ff;
+    --content-bg: #f8fafc;
+    --card-bg: #ffffff;
+    --dropdown-bg: #ffffff;
+    
+    /* Form Elements */
+    --input-bg: #ffffff;
+    --table-header-bg: #faf5ff;
+    
+    /* Chat */
+    --chat-bg: #ffffff;
+    --message-bg: #f3e8ff;
+}
+
+/* Red Theme */
+.theme-red {
+    --primary-color: #dc2626;
+    --primary-hover: #b91c1c;
+    --bg-color: #fef2f2;
+    --text-color: #7f1d1d;
+    --text-secondary: #991b1b;
+    --border-color: #fecaca;
+    --hover-bg: #fee2e2;
+    
+    /* Layout */
+    --header-bg: #ffffff;
+    --sidebar-bg: #fef2f2;
+    --sidebar-hover: #fee2e2;
+    --content-bg: #f8fafc;
+    --card-bg: #ffffff;
+    --dropdown-bg: #ffffff;
+    
+    /* Form Elements */
+    --input-bg: #ffffff;
+    --table-header-bg: #fef2f2;
+    
+    /* Chat */
+    --chat-bg: #ffffff;
+    --message-bg: #fee2e2;
+}
+
+/* Orange Theme */
+.theme-orange {
+    --primary-color: #ea580c;
+    --primary-hover: #c2410c;
+    --bg-color: #fff7ed;
+    --text-color: #7c2d12;
+    --text-secondary: #9a3412;
+    --border-color: #fed7aa;
+    --hover-bg: #ffedd5;
+    
+    /* Layout */
+    --header-bg: #ffffff;
+    --sidebar-bg: #fff7ed;
+    --sidebar-hover: #ffedd5;
+    --content-bg: #f8fafc;
+    --card-bg: #ffffff;
+    --dropdown-bg: #ffffff;
+    
+    /* Form Elements */
+    --input-bg: #ffffff;
+    --table-header-bg: #fff7ed;
+    
+    /* Chat */
+    --chat-bg: #ffffff;
+    --message-bg: #ffedd5;
+}
+
+/* Theme Transition */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Theme Selector Styles */
+.theme-selector {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.theme-option {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.theme-option:hover {
+    transform: scale(1.1);
+    border-color: var(--text-secondary);
+}
+
+.theme-option.active {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+.theme-option.active::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Individual theme colors for selector */
+.theme-option[data-theme="light"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.theme-option[data-theme="dark"] {
+    background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+}
+
+.theme-option[data-theme="blue"] {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+}
+
+.theme-option[data-theme="green"] {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+}
+
+.theme-option[data-theme="purple"] {
+    background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+}
+
+.theme-option[data-theme="red"] {
+    background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+}
+
+.theme-option[data-theme="orange"] {
+    background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+}
+
+/* Dark theme adjustments */
+.theme-dark .login-screen {
+    background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+}
+
+.theme-dark .login-container {
+    background: var(--card-bg);
+    color: var(--text-color);
+}
+
+.theme-dark .login-header h1 {
+    color: var(--text-color);
+}
+
+.theme-dark .login-header p {
+    color: var(--text-secondary);
+}
+
+.theme-dark .form-group label {
+    color: var(--text-color);
+}
+
+.theme-dark .demo-credentials {
+    background: var(--hover-bg);
+}
+
+.theme-dark .demo-credentials h4 {
+    color: var(--text-color);
+}
+
+.theme-dark .demo-credentials p {
+    color: var(--text-secondary);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-secondary);
+}
+
+/* Theme-specific scrollbar for dark mode */
+.theme-dark ::-webkit-scrollbar-thumb {
+    background: var(--hover-bg);
+}
+
+.theme-dark ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-secondary);
+}
+
+/* Print Styles */
+@media print {
+    .sidebar,
+    .app-header,
+    .chat-window,
+    .btn,
+    .theme-toggle,
+    .user-menu {
+        display: none !important;
+    }
+    
+    .main-app {
+        grid-template-areas: "content";
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+    }
+    
+    .main-content {
+        padding: 0;
+    }
+    
+    .card {
+        border: 1px solid #000;
+        box-shadow: none;
+        margin-bottom: 20px;
+        page-break-inside: avoid;
+    }
+}

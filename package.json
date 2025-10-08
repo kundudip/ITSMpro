@@ -1,0 +1,34 @@
+{
+  "name": "enterprise-agent-chat",
+  "version": "1.0.0",
+  "description": "Interactive, user-friendly, efficient Agent Chat app for small enterprises",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000 -o",
+    "dev": "http-server -p 8000 -o -c-1",
+    "build": "echo 'No build process needed - static files ready for deployment'",
+    "serve": "python server.py"
+  },
+  "keywords": [
+    "chat",
+    "support",
+    "enterprise",
+    "customer-service",
+    "agent",
+    "admin",
+    "dashboard"
+  ],
+  "author": "Enterprise Chat Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "."
+  },
+  "homepage": ".",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
